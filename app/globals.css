@@ -1,0 +1,25 @@
+:root{--bg:#0b1020;--panel:#121a35;--text:#e5e7eb;--muted:#9ca3af;--accent:#22d3ee;--danger:#f87171}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:linear-gradient(180deg,#0b1020,#0f172a);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Noto Sans','Helvetica Neue',Arial}
+.container{display:flex;min-height:100dvh;flex-direction:column;align-items:center;gap:24px;padding:24px}
+.header{text-align:center;margin-top:8px}
+.header h1{margin:0;font-size:28px;letter-spacing:.5px}
+.header p{margin:4px 0 0;color:var(--muted)}
+.panel{width:100%;max-width:720px;background:rgba(18,26,53,.6);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:16px}
+.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.mic{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.04);padding:10px 14px;border-radius:999px;color:var(--text);cursor:pointer;transition:transform .08s ease, background .15s}
+.mic:hover{background:rgba(255,255,255,.08)}
+.mic.active{background:rgba(34,211,238,.1);border-color:rgba(34,211,238,.4)}
+.badge{font-size:12px;color:var(--muted);border:1px solid rgba(255,255,255,.1);padding:4px 8px;border-radius:999px}
+.transcript{white-space:pre-wrap;color:var(--text);opacity:.95}
+.hint{color:var(--muted);font-size:13px}
+.log{display:flex;flex-direction:column;gap:8px;max-height:40dvh;overflow:auto}
+.log-item{display:flex;gap:10px;align-items:flex-start}
+.log-item .role{width:56px;flex:0 0 auto;color:var(--muted);font-size:12px;margin-top:2px}
+.log-item .bubble{flex:1;background:rgba(255,255,255,.05);padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.08)}
+.input{display:flex;gap:10px;margin-top:8px}
+.input input{flex:1;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:10px 12px;color:var(--text)}
+.input button{background:var(--panel);border:1px solid rgba(255,255,255,.12);color:var(--text);border-radius:10px;padding:10px 14px;cursor:pointer}
+.footer{opacity:.6;font-size:12px}
+.link{color:var(--accent)}
